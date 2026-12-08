@@ -138,6 +138,7 @@
 | 68 | [컨테이너 런타임 보안 — rootless, capabilities, seccomp, AppArmor](09-security/day68-container-runtime-security.md) | ✅ |
 | 69 | [K8s 워크로드 보안 — Pod Security Admission, securityContext, kube-bench](09-security/day69-k8s-workload-security.md) | ✅ |
 | 70 | [NetworkPolicy와 제로 트러스트, mTLS](09-security/day70-networkpolicy-zero-trust.md) | ✅ |
+| 70+ | [번외: DB 우회 접속 차단 — NetworkPolicy가 막는 것과 못 막는 것](09-security/day70x-db-bypass-networkpolicy.md) | ✅ |
 | 71 | [시크릿·인증서 — OpenBao/Vault, cert-manager](09-security/day71-vault-cert-manager.md) | ✅ |
 | 72 | [런타임 위협 탐지 — Falco](09-security/day72-falco.md) | ✅ |
 | 73 | [인증 통합과 감사 — Keycloak OIDC SSO, K8s 감사 로그](09-security/day73-keycloak-sso-audit.md) | ✅ |
